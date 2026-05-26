@@ -22,7 +22,6 @@ const colors = {
 // ============================================================
 function Navbar() {
   const [scrolled, setScrolled] = useState(false);
-  const [menuOpen, setMenuOpen] = useState(false);
 
   // Add a shadow to navbar when user scrolls down
   useEffect(() => {
@@ -34,7 +33,6 @@ function Navbar() {
   // Smooth scroll to any section by its ID
   const scrollTo = (id) => {
     document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
-    setMenuOpen(false);
   };
 
   const navLinks = [
